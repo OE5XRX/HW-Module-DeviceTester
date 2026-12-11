@@ -17,6 +17,8 @@ description: Bringup und Test-Board für die OE5XRX-Hardware-Module — Standalo
 
 ## Übersicht
 
+> **Varianten:** Dieser Text beschreibt die Standard-Variante. Bei der Variante **Slot** (Betrieb im Gehäuse-Slot) sind J201–J203, C201, R201–R203 und D201 nicht bestückt — siehe [Downloads](#daten).
+
 Universelles Bringup- und Test-Board für alle OE5XRX-Hardware-Module. Es hat zwei voneinander unabhängige Steckverbinder-Seiten und kombiniert sie mit USB-C-PC-Anschlüssen, einer +12V-Schraubterminal-Quelle und einem 4-Pin-Flash-Header für CM4-rpiboot:
 
 - **Device-Tester-Seite** (`J203`, männlicher PCN10-Stecker — wie ein BusBoard-Slot): Hier wird ein zu testendes Modul (PowerBoard, CM4Carrier, FM-Transceiver etc.) eingesteckt. Das Modul wird vom DeviceTester aus mit Strom versorgt — USB-C `J201` bringt +5V_A; Phoenix-Schraubterminal `J101` bringt +12V (für Module die echte +12V brauchen, z.B. FM-Modul mit SA818-TX-Spitzen).
