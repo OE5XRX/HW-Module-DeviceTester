@@ -6,4 +6,6 @@ on:
 jobs:
   build:
     uses: OE5XRX/HW-Module-CI/.github/workflows/create-release-docs.yaml@main
+    with:
+      variants: "default,Slot"
     secrets: inherit
