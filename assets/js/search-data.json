@@ -64,7 +64,7 @@
   },"9": {
     "doc": "Device Tester",
     "title": "Daten",
-    "content": ". | Schaltplan | BOM | iBOM | JLCPCB fabrication &amp; stencil | JLCPCB Bom | JLCPCB Pick&amp;Place | . ",
+    "content": "Das Board gibt es in zwei Varianten (KiCad Design Variants), jeweils mit eigenem Export. Standard . | Schaltplan | BOM | iBOM | STEP (3D) | JLCPCB fabrication &amp; stencil | JLCPCB Bom | JLCPCB Pick&amp;Place | . Slot (Betrieb im Gehäuse-Slot, J201–J203/C201/R201–R203/D201 nicht bestückt) . | Schaltplan | BOM | iBOM | STEP (3D) | JLCPCB fabrication &amp; stencil | JLCPCB Bom | JLCPCB Pick&amp;Place | . ",
     "url": "/#daten",
     
     "relUrl": "/#daten"
